@@ -1,18 +1,21 @@
 ---
 layout: default
 ---
-<article>
-  <h1>{{ page.title }}</h1>
-  <p>{{ page.description }}</p>
-  {% assign entries = site.posts | where: 'diary', page.key | sort: 'date' | reverse %}
-  {% if entries.size > 0 %}
-    <ul class="archive">
-      {% for entry in entries %}
-        {% include entry.html %}
-      {% endfor %}
-    </ul>
-  {% else %}
-    <p class="summary">No entries yet.</p>
-  {% endif %}
-  <a class="more" href="/">← All diaries</a>
-</article>
+<div class="intro">
+  <div>
+    <h1>{{ page.title | escape }}</h1>
+    <p>{{ page.description | escape }}</p>
+  </div>
+  <img src="/assets/img/notebooks.webp" alt="" width="1448" height="1086">
+</div>
+{% assign diaries = site.diaries | sort: 'order' %}
+<nav class="diaries" aria-label="Browse entries">
+  <a href="/">Latest</a>
+  {% for diary in diaries %}
+    <a href="{{ diary.url }}"{% if page.key == diary.key %} aria-current="page"{% endif %}>
+      <span class="full-name">{{ diary.title | escape }}</span>
+      <span class="short-name" aria-hidden="true">{{ diary.short | default: diary.title | escape }}</span>
+    </a>
+  {% endfor %}
+</nav>
+{% include reading-list.html %}

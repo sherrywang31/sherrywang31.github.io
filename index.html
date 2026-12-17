@@ -11,22 +11,22 @@ layout: default
   </div>
   <img src="/assets/img/notebooks.webp" alt="" width="1448" height="1086">
 </div>
-<div class="diaries">
-  {% assign diaries = site.diaries | sort: 'order' %}
-  {% for diary in diaries %}
-    <section>
-      <h2><a href="{{ diary.url }}">{{ diary.title }}</a></h2>
-      {% assign entries = site.posts | where: 'diary', diary.key | sort: 'date' | reverse %}
-      {% if entries.size > 0 %}
-        <ul>
-          {% for entry in entries limit:3 %}
-            {% include entry.html %}
-          {% endfor %}
-        </ul>
-        <a class="more" href="{{ diary.url }}" aria-label="All entries in {{ diary.title }}">All entries →</a>
-      {% else %}
-        <p class="summary">{{ diary.description }}</p>
-      {% endif %}
-    </section>
-  {% endfor %}
+<div class="home-index">
+  <section aria-labelledby="latest">
+    <div class="index-heading">
+      <h2 id="latest">Latest entries</h2>
+      <a class="jump" href="#diaries">Browse diaries ↓</a>
+    </div>
+    {% include reading-list.html %}
+  </section>
+  <nav id="diaries" tabindex="-1" aria-label="Diaries">
+    <div class="index-heading"><h2>Diaries</h2></div>
+    {% assign diaries = site.diaries | sort: 'order' %}
+    {% for diary in diaries %}
+      <a href="{{ diary.url }}">
+        <span>{{ diary.title | escape }}</span>
+        <small>{{ diary.description | escape }}</small>
+      </a>
+    {% endfor %}
+  </nav>
 </div>

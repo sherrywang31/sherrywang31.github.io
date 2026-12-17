@@ -1,6 +1,10 @@
+{% assign source_diary = site.diaries | where: 'key', entry.diary | first %}
 <li>
   <a href="{{ entry.url }}">
-    <time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%b %-d, %Y' }}</time>
-    {{ entry.title | escape }}
+    <span>{{ entry.title | escape }}</span>
+    <small class="entry-meta">
+      <span class="diary-tag">{{ source_diary.short | default: source_diary.title | escape }}</span>
+      <time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%b %-d, %Y' }}</time>
+    </small>
   </a>
 </li>

@@ -19,9 +19,9 @@ First paragraph.
 ![Description of the photo](/assets/img/example.jpg)
 ```
 
-Use `manager`, `builder`, `mom`, or `seeker` for the diary. Upload optional photos to `assets/img/`. The homepage lists the latest three entries in each diary and links to its archive.
+Use `manager`, `builder`, `mom`, or `seeker` for the diary. Upload optional photos to `assets/img/`. The homepage shows the six newest posts across all diaries. Each diary has its own list. Older entries expand in place.
 
-To add a diary, copy a file in `_diaries`, match its key to the new filename, and give it a distinct order.
+To add a diary, copy a file in `_diaries`, match its key to the new filename, and give it a distinct order and a short name for small screens.
 
 ## Local preview
 

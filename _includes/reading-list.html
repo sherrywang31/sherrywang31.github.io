@@ -1,0 +1,23 @@
+{% assign entries = site.posts | sort: 'date' | reverse %}
+{% if page.key %}
+  {% assign entries = entries | where: 'diary', page.key %}
+{% endif %}
+{% if entries.size > 0 %}
+  <ul class="entries">
+    {% for entry in entries limit:6 %}
+      {% include entry.html %}
+    {% endfor %}
+  </ul>
+  {% if entries.size > 6 %}
+    <details>
+      <summary>Older entries</summary>
+      <ul class="entries">
+        {% for entry in entries offset:6 %}
+          {% include entry.html %}
+        {% endfor %}
+      </ul>
+    </details>
+  {% endif %}
+{% else %}
+  <p>No entries yet.</p>
+{% endif %}
