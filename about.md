@@ -14,5 +14,7 @@ I’m especially interested in the moment when something I built to solve one pr
 
 At home, I’m raising two kids. [Mom’s Diary](/mom/) is where I’ll keep the parts of our days I want to remember.
 
+In my [Seeker’s Diary](/seeker/), I write about my Christian faith and the questions that stay with me after an ordinary conversation, like how much money is enough.
+
 [GitHub](https://github.com/sherrywang31) · [All diaries](/)
 </article>
