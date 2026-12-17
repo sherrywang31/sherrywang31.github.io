@@ -4,7 +4,7 @@ diary: mom
 description: "A reflection on motherhood, uncertainty, love, and learning to trust my own desires."
 ---
 
-*Mom’s Diary | A reflection on motherhood, uncertainty, love, and learning to trust my own desires.*
+*Mom’s Diary &#124; A reflection on motherhood, uncertainty, love, and learning to trust my own desires.*
 
 My husband and I have been trying to decide whether to have a third child.
 
