@@ -1,0 +1,6 @@
+<li>
+  <a href="{{ entry.url }}">
+    <time datetime="{{ entry.date | date: '%Y-%m-%d' }}">{{ entry.date | date: '%b %-d, %Y' }}</time>
+    {{ entry.title | escape }}
+  </a>
+</li>

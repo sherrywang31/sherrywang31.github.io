@@ -1,4 +1,31 @@
 ---
-layout: home
-# Index page
+layout: default
 ---
+<div class="intro">
+  <div>
+    <h1>Hi, I’m Sherry<span>.</span></h1>
+    <p>I’m an AI/ML engineer, a new manager, and a mom of two.</p>
+    <p>I like work that gives me a wide range of problems and the freedom to follow my curiosity. I want to turn what I learn into things people can use, stretch my skills, and help my team do work that matters.</p>
+    <p>I also write about being a mom, and how guilt and joy can show up in the same afternoon.</p>
+  </div>
+  <img src="/assets/img/notebooks.webp" alt="" width="1448" height="1086">
+</div>
+<div class="diaries">
+  {% assign diaries = site.diaries | sort: 'order' %}
+  {% for diary in diaries %}
+    <section>
+      <h2><a href="{{ diary.url }}">{{ diary.title }}</a></h2>
+      {% assign entries = site.posts | where: 'diary', diary.key | sort: 'date' | reverse %}
+      {% if entries.size > 0 %}
+        <ul>
+          {% for entry in entries limit:3 %}
+            {% include entry.html %}
+          {% endfor %}
+        </ul>
+        <a class="more" href="{{ diary.url }}" aria-label="All entries in {{ diary.title }}">All entries →</a>
+      {% else %}
+        <p class="summary">{{ diary.description }}</p>
+      {% endif %}
+    </section>
+  {% endfor %}
+</div>
