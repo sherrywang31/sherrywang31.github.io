@@ -5,57 +5,85 @@ date: 2026-11-04 12:00:00 -0600
 description: "What knowledge would I retain if the tool disappeared tomorrow?"
 ---
 
-Recently, I’ve been observing the growing enthusiasm around AI development tools like Herdr and Orca. As engineers explore different ways to manage multiple agents, parallelize development, and automate their work, there seems to be an emerging perception that those who adopt more modern tools are somehow more technically advanced.
+I’ve been feeling a strange tension lately as I watch engineers adopt emerging AI development tools like Herdr and Orca.
 
-It reminds me of something I disliked earlier in my engineering career: the perception that someone using Vim was a more serious engineer than someone using VS Code.
+On one hand, I’m genuinely excited about these tools. I want to understand what they enable, experiment with different ways of working with AI agents, and discover possibilities I haven’t considered before.
 
-I’ve always felt somewhat uncomfortable with that association. Now, with the rapid evolution of AI tooling, I find myself experiencing the same frustration again.
+On the other hand, I find myself getting annoyed when I see people treating engineers who use these tools as technically superior.
 
-But I also wonder whether my reaction carries its own bias.
+What bothers me isn’t that people are excited about new tools. It’s how quickly the choice of a tool becomes a judgment about the person using it.
+
+It reminds me of something I disliked earlier in my engineering career: the perception that someone using Vim was a more hardcore engineer than someone using a conventional IDE.
+
+I never quite understood why the choice of an editor should carry so much weight in how we evaluate someone’s technical ability.
+
+And now, years later, I feel like I’m watching the same thing happen again.
+
+But this time, I find myself questioning my own reaction more.
+
+Am I frustrated because people are using the wrong criteria to evaluate technical competence? Or am I rationalizing my own choices because I don’t want to feel behind?
+
+Probably some combination of both.
 
 ## Adopting a New Tool Is Not the Same as Adopting a New Way of Working
 
-Suppose someone starts using Herdr to manage multiple AI coding agents. Previously, they opened multiple terminal windows in VS Code. Now, they manage those sessions through a more specialized interface.
+Take Herdr as an example.
 
-Has their way of working fundamentally changed?
+Suppose I currently have several terminal sessions open in VS Code, each running an AI coding agent. Tomorrow, I switch to Herdr and start managing those same agents through a more specialized interface.
 
-Perhaps. But not necessarily.
+Am I now a more advanced AI practitioner?
 
-They might still be decomposing tasks, providing context, reviewing outputs, and coordinating work in exactly the same way as before.
+If I’m still assigning tasks, providing context, monitoring progress, and reviewing outputs in exactly the same way, what has fundamentally changed?
 
-Meanwhile, someone who continues using VS Code might be actively experimenting with how to delegate entire problems to agents, how to reduce human intervention, how to establish reliable feedback mechanisms, and how to parallelize independent work.
+I may have improved the ergonomics of my workflow, which is valuable. But I haven’t necessarily developed a better understanding of how to work with AI.
 
-From the outside, the first person might appear more technologically advanced. But the second person might be making more substantial progress in understanding how to work with AI.
+Meanwhile, someone using nothing more than VS Code and a terminal could be experimenting with how to give agents greater autonomy, how to decompose complex problems into independent tasks, or how to establish feedback loops that allow agents to correct their own mistakes.
 
-I think this is the distinction that matters to me.
+What frustrates me is that the former is much easier to recognize than the latter.
+
+It’s easy to see someone running ten agents in a sophisticated interface. It’s much harder to see the quality of their task decomposition, the thought behind their validation mechanisms, or the engineering judgment that goes into deciding what should and shouldn’t be delegated.
+
+The visible sophistication of the setup can overshadow the less visible sophistication of the thinking.
 
 What tool we use matters less than how we use it.
 
-The adoption of a new tool does not necessarily indicate the adoption of a new way of thinking.
+At least, that’s what I believe. But I also want to challenge that belief.
 
-## But Does Tool Adoption Tell Us Something?
+## The Part Where I Might Be Wrong
 
-To be fair, I don’t think the association between tool adoption and technical capability is entirely unfounded.
+Looking back at the Vim example, there is something I might not have appreciated enough at the time.
 
-Going back to the Vim example, people who chose to invest time learning and configuring Vim might have been more inclined to explore, customize, and question their existing development environments.
+People who chose to learn Vim were often willing to invest considerable effort into understanding and customizing their development environments. They questioned defaults. They explored alternatives. They were willing to tolerate short-term inconvenience in pursuit of potential long-term improvements.
 
-There is something valuable about that tendency.
+Vim itself might not have made them better engineers, but perhaps their willingness to explore reflected qualities that could.
 
-Similarly, engineers who actively explore emerging AI tools might expose themselves to possibilities that others haven’t considered. They might discover new approaches simply because they are willing to step outside their familiar environments.
+And I think the same argument applies to emerging AI tools.
 
-In an age when technology is evolving so rapidly, that willingness to explore is increasingly important.
+Someone experimenting with Herdr or Orca might encounter a workflow that would never have occurred to me while working within my familiar environment.
 
-Perhaps what deserves recognition is not the particular tool someone uses, but the intellectual curiosity that led them to try it.
+Even if I could technically reproduce that workflow in VS Code, would I have discovered it on my own?
 
-The problem arises when we confuse the two.
+That’s a harder question to answer.
 
-Using a modern tool can be a signal of curiosity, but it is not proof of curiosity, and certainly not proof of technical superiority.
+There is a difference between knowing that something is possible with your existing tools and actually discovering that possibility through exposure to a different tool.
 
-I also need to be careful about my own reaction. Just because I dislike the prestige associated with certain tools doesn’t mean I should underestimate their potential value.
+This is where my frustration becomes a little uncomfortable.
 
-Rejecting a tool because it is fashionable can be just as limiting as adopting it because it is fashionable.
+I don’t want my dislike of tool elitism to become an excuse for staying within my comfort zone. I don’t want to dismiss something as merely a different interface before I’ve given myself enough opportunity to understand how it might change my thinking.
 
-## What Are We Actually Trying to Learn?
+At the same time, I don’t want to spend my time adopting tools simply because I feel that not using them might make me appear less technically capable.
+
+I’m trying to distinguish between two very different motivations:
+
+I want to try this because there might be something valuable I haven’t discovered yet.
+
+And:
+
+I feel like I need to try this because other technically capable people are using it, and I don’t want to be left behind.
+
+In practice, those motivations aren’t always easy to separate.
+
+## What Am I Actually Trying to Learn?
 
 I’ve started thinking about technological exploration at three different levels:
 
@@ -69,17 +97,25 @@ A new tool might introduce me to a different workflow. A different workflow migh
 
 What interests me most is the latter two.
 
-For example, rather than learning how to manage ten AI agents simultaneously, I’m more interested in understanding how to structure work so that ten agents can operate independently and produce useful results without requiring my constant attention.
+Rather than learning how to manage ten AI agents simultaneously, I’m more interested in understanding when it actually makes sense to run ten agents and how to structure their work so they don’t require my constant attention.
 
 Rather than finding a better interface for monitoring agents, I’m interested in understanding how to design a process that requires less monitoring in the first place.
 
 Rather than generating more code in parallel, I’m interested in whether I can deliver more reliable solutions with less human effort.
 
-These questions remain relevant regardless of which tool eventually becomes the industry standard.
+But perhaps experimenting with new tools is precisely how I’ll discover some of the answers to these questions.
+
+I don’t necessarily know which experiences will lead to a meaningful insight before I have them. If I demand a clear productivity benefit before trying anything new, I might be optimizing away the very exploration that allows me to discover better ways of working.
 
 ## Building Knowledge That Outlives the Tool
 
-One thing that makes me hesitant about becoming too invested in any particular AI tool is how quickly the landscape is changing.
+Another source of tension for me is how quickly the AI tooling landscape is changing.
+
+There is always another tool to try, another workflow to explore, another person demonstrating something that makes my current setup feel outdated.
+
+I sometimes wonder whether I should be spending more time exploring these tools or going deeper into the capabilities of the ones I already use.
+
+Both feel like reasonable investments. And both come with an opportunity cost.
 
 A tool that feels revolutionary today might become obsolete in six months. A sophisticated feature that requires extensive configuration today might become a standard capability tomorrow.
 
@@ -92,24 +128,30 @@ So when I invest time in exploring something new, I want to ask myself:
 
 That last question is particularly meaningful to me.
 
-If I learn a better way to decompose problems, delegate responsibilities, manage context, or validate autonomous work, that knowledge will remain useful even when the tools change.
+If I try Herdr and discover a fundamentally better way to coordinate AI agents, but eventually return to VS Code, I would still consider that a successful experiment.
+
+I’ve gained something that isn’t tied to the tool itself.
 
 I want my exploration to accumulate into transferable capabilities, rather than merely a growing collection of tools I know how to operate.
 
 ## The Kind of Builder I Want to Become
 
-I don’t want to become someone who resists new technology simply because my existing tools work well enough.
+I haven’t entirely resolved this tension.
 
-But I also don’t want to feel pressured to adopt new tools merely to demonstrate that I’m keeping up.
+Part of me wants to ignore the noise around new tooling and focus on becoming better at solving problems. Another part of me recognizes that, in a period of rapid technological change, ignoring new tools could mean missing opportunities to fundamentally rethink how I solve those problems.
 
-I want to remain curious. I want to experiment. I want to be willing to abandon familiar approaches when I discover better ones.
+I don’t want to mistake familiarity for good engineering judgment. But I don’t want to mistake novelty for technical progress either.
 
-At the same time, I want to distinguish technological sophistication from engineering effectiveness, and visible novelty from genuine innovation.
+I want to be comfortable trying a new tool without feeling obligated to keep using it. Equally, I want to be comfortable returning to a familiar tool without interpreting that decision as a step backward.
 
-Perhaps the most exciting opportunity in the AI era is not that we have more sophisticated development tools, but that we have an opportunity to fundamentally rethink how intellectual work is done.
+And when I see someone using a more sophisticated setup than mine, I want my first reaction to be curiosity rather than either admiration or skepticism.
 
-That requires experimenting with how we work, not merely what we work with.
+What have they learned? Are they doing something fundamentally different? Is there something about their way of working that I haven’t considered?
 
-I want to measure my own growth not by how modern my toolkit is, but by how my thinking has evolved, what new capabilities I have acquired, and what I am now able to create.
+Perhaps that’s a more productive way to engage with the changes happening around me.
 
-The tool is an enabler. The capability we develop through using it is the real asset.
+I still believe that how we use our tools matters more than which tools we use. But I’m also learning that exploring different tools can be an important part of discovering how to use them better.
+
+I don’t want to measure my growth by how modern my toolkit is. I want to measure it by how my thinking has evolved, what new capabilities I have acquired, and what I am now able to create.
+
+I want to keep up with the evolution of capabilities, not just the evolution of tools. And I want to remain curious enough to know the difference.
