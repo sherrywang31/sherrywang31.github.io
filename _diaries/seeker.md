@@ -2,5 +2,5 @@
 key: seeker
 title: Seeker’s Diary
 order: 4
-description: Questions about faith, what I value, and how I want to live.
+description: Reflections on faith, culture, identity, and the assumptions I rarely think to question.
 ---
