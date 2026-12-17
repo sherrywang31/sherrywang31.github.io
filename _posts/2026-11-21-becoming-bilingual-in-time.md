@@ -1,7 +1,7 @@
 ---
 title: "Becoming Bilingual in Time"
 diary: seeker
-date: 2026-12-16 21:44:00 -0600
+date: 2026-11-21 21:44:00 -0600
 description: "How my parents’ visit made me question what I had come to associate with waking up early."
 ---
 
