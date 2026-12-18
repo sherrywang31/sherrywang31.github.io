@@ -2,6 +2,7 @@ title: Sherry’s Soliloquies
 description: "Sherry’s diaries on learning to lead, building useful things, raising two kids, and exploring faith, culture, and identity."
 url: https://sherrywang31.github.io
 baseurl: ""
+newsletter_url: ""
 timezone: America/Chicago
 permalink: /posts/:title/
 plugins: [jekyll-feed]

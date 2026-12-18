@@ -117,6 +117,11 @@ article ul li::marker { color: var(--red); }
 article p, article ul { font: 1.32rem/1.68 var(--serif); }
 article img { max-width: 100%; height: auto; display: block; margin: 2rem auto; }
 footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid var(--rule); }
+.newsletter { margin-top: 2rem; border-top: 1px solid var(--rule); padding-top: 1.4rem; }
+.newsletter h2 { margin: 0; font-size: 1.45rem; }
+.newsletter p { margin: .5rem 0; font: 1rem/1.5 system-ui, sans-serif; color: #5e554e; text-wrap: pretty; }
+.newsletter a { display: inline-block; padding: .5rem 0; color: var(--red); font-size: 1rem; font-weight: 600; }
+.newsletter + footer { margin-top: 1rem; }
 @media (max-width: 60rem) {
   .home-index { display: block; }
   .jump { display: inline; font-size: .92rem; color: var(--red); }

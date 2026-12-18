@@ -19,14 +19,17 @@ layout: default
     </div>
     {% include reading-list.html %}
   </section>
-  <nav id="diaries" tabindex="-1" aria-label="Diaries">
-    <div class="index-heading"><h2>Diaries</h2></div>
-    {% assign diaries = site.diaries | sort: 'order' %}
-    {% for diary in diaries %}
-      <a href="{{ diary.url }}">
-        <span>{{ diary.title | escape }}</span>
-        <small>{{ diary.description | escape }}</small>
-      </a>
-    {% endfor %}
-  </nav>
+  <div>
+    <nav id="diaries" tabindex="-1" aria-label="Diaries">
+      <div class="index-heading"><h2>Diaries</h2></div>
+      {% assign diaries = site.diaries | sort: 'order' %}
+      {% for diary in diaries %}
+        <a href="{{ diary.url }}">
+          <span>{{ diary.title | escape }}</span>
+          <small>{{ diary.description | escape }}</small>
+        </a>
+      {% endfor %}
+    </nav>
+    {% include newsletter.html %}
+  </div>
 </div>
