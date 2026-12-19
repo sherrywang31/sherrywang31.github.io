@@ -25,7 +25,9 @@ To add a diary, copy a file in `_diaries`, match its key to the new filename, an
 
 ## Letters from Sherry
 
-Set `newsletter_url` in `_config.yml` to the public HTTPS share link for the Kit signup form. An empty value hides the link on the homepage and posts. Kit handles email addresses, confirmation and unsubscribe requests. Keep subscriber data and credentials out of the repository.
+Set `newsletter_url` in `_config.yml` to the public HTTPS subscription link for Letters from Sherry on Substack. Check that the link opens the right publication for a signed-out reader. Leaving it empty hides the invitation on the homepage and posts.
+
+Substack manages signups and unsubscribes. Keep subscriber data and private links out of the repository. The Sunday Gmail draft is for review. Copy it into a Substack post and preview it before sending to readers.
 
 ## Local preview
 
